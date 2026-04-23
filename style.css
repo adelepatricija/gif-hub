@@ -1,0 +1,79 @@
+/* Basic page setup */
+
+body {
+  font-family: "Impact", Courier, monospace;
+  margin: 1rem;
+  background: rgb(214, 117, 195);
+  font-size: 5rem;
+  overflow: hidden;
+}
+
+
+
+/* The pinboard grid */
+
+.pinboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.pin {
+  border: 8px solid rgb(235, 172, 204);
+  cursor: pointer;
+  margin: 0;
+}
+
+.pin img {
+  width: 100%;
+  display: block;
+}
+
+/* By default: show images, hide descriptions */
+
+.pin figcaption {
+  display: none;
+}
+
+.special-pin figcaption {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.2rem;
+  background: dark rgb(78, 38, 131);
+}
+/* When the pin has the class "text-mode",
+   swap them: hide images, show descriptions */
+
+.pin.text-mode img {
+  display: none;
+}
+
+.pin.text-mode figcaption {
+  display: block;
+  padding: 1.5rem;
+}
+
+/* floating icon (screensaver effect) */
+.floatingIcon {
+  position: fixed;
+  width: 100px;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+/* center title link */
+.title {
+  position: fixed;
+  opacity: 0.5;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+
+  text-decoration: none;
+  color: rgb(125, 5, 103);
+  font-family: "Impact", Courier, monospace;
+  font-size: 15rem;
+  z-index: 1; /* LOWER layer */
+}
